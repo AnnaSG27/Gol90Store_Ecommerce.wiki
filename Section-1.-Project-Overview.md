@@ -71,12 +71,12 @@ This architecture ensures scalability, resilience, and alignment with industry s
 
 ## 1.3 Team Members and Roles
 
-| Name | Role | Responsibilities |
-|---|---|---|
-| Andrés Vélez Rendón | avelezr8@eafit.edu.co | Backend Lead & SW Arquitect | Domain model design, APIs, security, AWS deployment, Dockerization |
-| David Sidney Curelop | Frontend Lead | UI/UX design, React implementation, backend integration |
-| Anna Giraldo | asgiraldo3@eafit.edu.co | Frontend Developer | UI/UX design, React implementation, backend integration |
-| Abraham Navarro | aenavarrom@eafit.edu.co | DevOps & Infrastructure | environment configuration, continuous integration |
+| Name                     | Email                          | Role                         | Responsibilities                                                                 |
+|--------------------------|--------------------------------|------------------------------|----------------------------------------------------------------------------------|
+| Andrés Vélez Rendón      | avelezr8@eafit.edu.co          | Backend Lead & Architect     | Domain model design, API development, security configuration, AWS deployment, Dockerization |
+| David Sidney Curelop     | dscurelop1@eafit.edu.co        | Frontend Lead                | UI/UX architecture, React implementation, backend integration                   |
+| Anna Giraldo             | asgiraldo3@eafit.edu.co        | Frontend Developer           | Component development, interface refinement, API consumption                    |
+| Abraham Navarro          | aenavarrom@eafit.edu.co        | DevOps & Infrastructure      | Environment configuration, container orchestration, CI/CD setup                 |
 
 The role distribution follows a clear technical structure that separates responsibilities, minimizes overlap, and enables parallel development.
 
