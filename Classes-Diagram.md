@@ -132,7 +132,7 @@ Represents the payment record associated with an order. Includes id, status, ref
 ---
 
 ### Domain Diagram (Main Entities Only)
-
+(The following diagram was built exclusively with the MAIN ENTITIES as it was prompted by the guide document)
 The following class diagram represents the primary domain structure:
 
 ```mermaid
