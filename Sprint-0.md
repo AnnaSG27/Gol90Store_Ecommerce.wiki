@@ -23,7 +23,7 @@ El Story Mapping representa el flujo de trabajo de los usuarios en la plataforma
 
 # 3. Arquitectura del Sistema
 
-## 3.1 
+## 3.1 Alcance del MVP
 El MVP (Minimum Viable Product) de Gol90Store_Ecommerce incluye las funcionalidades esenciales para que la plataforma pueda operar de forma básica como marketplace SaaS.
 
 ### Funcionalidades incluidas
