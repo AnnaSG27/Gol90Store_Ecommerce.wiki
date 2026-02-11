@@ -188,11 +188,10 @@ Order "1" *-- "1..*" OrderItem : contains
 Order "1" -- "0..1" Payment : paid through
 Order "0..*" -- "1" Store : placed at
 
-
-
-## Component Diagram of the System
-
 ---
+
+
+# Component Diagram of the System
 
 # Architectural Design Justification
 
