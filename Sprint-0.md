@@ -1,8 +1,10 @@
-Welcome to the Gol90Store_Ecommerce wiki!
-<html xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:w="urn:schemas-microsoft-com:office:word"
-xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
-xmlns="http://www.w3.org/TR/REC-html40">
+
+# Definición del Producto
+
+El sistema es una plataforma SaaS tipo marketplace orientada a pequeños emprendimientos que venden principalmente por redes sociales y requieren estructurar su operación digital. La aplicación permite a cada vendedor crear su propia tienda dentro de la plataforma, gestionar catálogo, pedidos y pagos, mientras los clientes pueden navegar, comparar y comprar productos desde una única interfaz web.
+
+El objetivo principal es centralizar la operación comercial en un solo sistema para reducir procesos manuales, errores de registro y dependencia de mensajería informal. La solución funciona bajo modelo donde múltiples negocios operan en una misma infraestructura pero con separación lógica de datos.
+
 
 <head>
 
@@ -786,7 +788,6 @@ div.WordSection1
 	font-family:"Cambria",serif;
 	mso-ansi-language:EN;}
 </style>
-<![endif]-->
 </head>
 
 <body lang=EN-US style='tab-interval:.5in;word-wrap:break-word'>
@@ -816,3 +817,109 @@ ACTIVIDAD: Registro | ACTIVIDAD: Gestión de Catálogo | ACTIVIDAD: Proceso de V
 </body>
 
 </html>
+# 3. Arquitectura del Sistema
+
+## 3.1 
+El MVP (Minimum Viable Product) de Gol90Store_Ecommerce incluye las funcionalidades esenciales para que la plataforma pueda operar de forma básica como marketplace SaaS.
+
+### Funcionalidades incluidas
+
+-   Registro e inicio de sesión de usuarios (cliente y vendedor)
+-   Creación y gestión de tiendas por vendedor
+-   CRUD de productos
+-   Visualización de catálogo
+-   Carrito de compras
+-   Creación de pedidos
+-   Registro de pago básico
+-   Panel administrativo simple
+    
+
+### Funcionalidades fuera del MVP
+
+-   App móvil nativa
+-   Analítica avanzada
+-   Recomendaciones
+-   Integración logística automática
+-   Escalamiento automático en la nube
+
+# 4. Dimensiones del Sistema y Requisitos No Funcionales
+
+## 4.1 Dimensiones del Sistema 
+
+Como proyecto académico con proyección real:
+
+-   Vendedores iniciales: 10 – 20
+-   Clientes registrados: 100 – 150
+-   Usuarios concurrentes estimados: 20 – 50
+-   Productos promedio por tienda: 20 – 50
+-   Total estimado de productos en el sistema: 200 – 250
+-   Peticiones promedio por segundo: < 5 rps
+
+## 4.2 Requisitos No Funcionales
+
+### Rendimiento
+
+-   Tiempo de respuesta menor a 500 ms en consultas simples.
+-   Paginación obligatoria en listados.
+
+### Seguridad
+
+-   Autenticación con Django Auth.
+-   Contraseñas hasheadas.
+-   Separación de datos por rol.
+-   Protección CSRF.
+    
+
+### Disponibilidad
+
+-   Disponibilidad mínima del 99% mensual.
+-   Backups periódicos de base de datos.
+    
+
+### Escalabilidad
+
+-   Arquitectura desacoplada (frontend + backend API).
+-   Posibilidad de escalar horizontalmente la capa de aplicación.
+    
+
+### Usabilidad
+
+-   Interfaz responsive. 
+-   Navegación intuitiva.  
+-   Validaciones en frontend y backend.
+
+# 5. Modelado del Dominio
+
+<img width="531" height="599" alt="DomainModel_Gol90Store drawio" src="https://github.com/user-attachments/assets/c878e997-5bd3-4116-9e41-222fc23cd8d3" />
+
+# 6. Descripción de Componentes
+
+## 6.1 Frontend
+
+-   HTML
+-   CSS
+-   React
+-   JavaScript
+
+## 6.2 Backend
+
+-   Django
+-   Django REST Framework
+ 
+Responsabilidades:
+-   Lógica de negocio
+-   Autenticación y autorización
+-   Gestión de roles
+-   Gestión multi-tenant básica
+-   Procesamiento de pedidos
+
+## 6.3 Base de Datos
+
+-   PostgreSQL
+
+## 6.4 Infraestructura
+
+-   VPS en la nube
+-   Docker 
+
+# 7. Diagrama de Componentes del Sistema
