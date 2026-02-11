@@ -94,7 +94,7 @@ Como proyecto académico con proyección real:
 
 # 5. Modelado del Dominio
 
-
+<img width="531" height="599" alt="DomainModel_Gol90Store drawio" src="https://github.com/user-attachments/assets/02849f49-9938-4a82-a81b-baf79a3ee80f" />
 
 # 6. Descripción de Componentes
 
