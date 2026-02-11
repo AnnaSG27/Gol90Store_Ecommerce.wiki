@@ -20,8 +20,6 @@ Below you will find photographic evidence captured during the session for record
 
 ![Initial Discussion](evidencia_1.png)
 
-*This image captures the beginning of the meeting, where key objectives and project scope were discussed.*
-
 ---
 
 ### Evidence 2 – Presentation and Review
@@ -39,6 +37,7 @@ Below you will find photographic evidence captured during the session for record
 ng and Agreement
 
 ![Closing Discussion](evidencia_3.png)
+<img width="1294" height="493" alt="evidencia_1" src="https://github.com/user-attachments/assets/b4750768-a7bf-462f-9e09-42ed62d22da9" />
 
 *This image documents the final discussion and confirmation of next steps.*
 
