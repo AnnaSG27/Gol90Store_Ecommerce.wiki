@@ -18,11 +18,11 @@ The product to be developed was agreed upon, and both parties confirmed their al
 
 ## Photographic Evidence
 
-![Evidence 1](evidencia_1.png)
+![Evidence 1](evidencia_1)
 
-![Evidence 2](evidencia_2.png)
+![Evidence 2](evidencia_2)
 
-![Evidence 3](evidencia_3.png)
+![Evidence 3](evidencia_3)
 
 ---
 
