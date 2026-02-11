@@ -18,17 +18,6 @@ The product to be developed was agreed upon, and both parties confirmed their al
 
 ## Photographic Evidence
 
-![Evidence 1](evidencia_1)
-
-![Evidence 2](evidencia_2)
-
-![Evidence 3](evidencia_3)
-
----
-
-## Additional Notes
-
-All images are stored within the repository and serve as supporting documentation of the meeting.
 <img width="1294" height="493" alt="evidencia_1" src="https://github.com/user-attachments/assets/19c00926-4be3-4ccd-8391-87b21abe6606" />
 <img width="1295" height="490" alt="evidencia_2" src="https://github.com/user-attachments/assets/c3459ec5-b5df-4715-8216-71b508f4a81f" />
 <img width="1297" height="492" alt="evidencia_3" src="https://github.com/user-attachments/assets/e5f89f15-e5ea-4ca8-b59f-3bee0d685353" />
