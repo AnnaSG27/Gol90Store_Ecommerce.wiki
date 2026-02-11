@@ -187,7 +187,7 @@ Product "1" -- "0..*" OrderItem : referenced in
 Order "1" *-- "1..*" OrderItem : contains
 Order "1" -- "0..1" Payment : paid through
 Order "0..*" -- "1" Store : placed at
-
+``` 
 ---
 
 
