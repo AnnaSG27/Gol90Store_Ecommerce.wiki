@@ -191,9 +191,7 @@ Order "0..*" -- "1" Store : placed at
 ---
 
 
-# Component Diagram of the System
-
-# Architectural Design Justification
+# Component Diagram of the System & Architectural Design Justification
 
 ## Overview
 
