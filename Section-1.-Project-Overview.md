@@ -73,9 +73,10 @@ This architecture ensures scalability, resilience, and alignment with industry s
 
 | Name | Role | Responsibilities |
 |---|---|---|
-| Andrés Vélez Rendón | Backend Lead & Architecture | Domain model design, REST APIs, security, AWS deployment |
-| Tomás Ramírez | Frontend Lead | UI/UX design, React implementation, backend integration |
-| Felipe Gómez | DevOps & Infrastructure | Dockerization, environment configuration, continuous integration |
+| Andrés Vélez Rendón | avelezr8@eafit.edu.co | Backend Lead & SW Arquitect | Domain model design, APIs, security, AWS deployment, Dockerization |
+| David Sidney Curelop | Frontend Lead | UI/UX design, React implementation, backend integration |
+| Anna Giraldo | asgiraldo3@eafit.edu.co | Frontend Developer | UI/UX design, React implementation, backend integration |
+| Abraham Navarro | aenavarrom@eafit.edu.co | DevOps & Infrastructure | environment configuration, continuous integration |
 
 The role distribution follows a clear technical structure that separates responsibilities, minimizes overlap, and enables parallel development.
 
@@ -121,16 +122,25 @@ The following diagram describes the actors and external systems that interact wi
 
 ---
 
-## 1.5 Interaction Flow
+## 1.5 Interaction Flows
 
-**Seller:**
-`Registration → Store setup → Product creation → Order reception → Dispatch management → Collaborative combo creation`
+### Seller Flow
 
-**Customer:**
-`Marketplace browsing → Product selection → Cart → Payment → Order confirmation`
+`Registration → Store Setup → Product Creation → Order Reception → Dispatch Management → Collaborative Combo Creation`
 
-**Administrator:**
-`Seller validation → Transaction supervision → Incident management`
+The seller begins by registering on the platform, providing business information and credentials for account validation. Once approved, the seller proceeds to configure their personalized store, including branding, subdomain selection, and basic store policies. With the store active, the seller creates and publishes products by defining descriptions, images, pricing, and initial inventory levels. As customers place orders, the seller receives real-time notifications through a centralized dashboard, where they can review order details, update fulfillment status, and manage dispatch logistics. Additionally, sellers have the option to collaborate with other vendors on the platform to create composite products (combos), where revenue is automatically split according to predefined agreements.
+
+### Customer Flow
+
+`Marketplace Browsing → Product Selection → Cart → Payment → Order Confirmation`
+
+The customer accesses the platform either through the shared marketplace or directly via a seller's custom subdomain. They browse available products using search and filtering capabilities, then select items and add them to a shopping cart. At checkout, the customer provides shipping information and proceeds to payment through the integrated payment gateway. Upon successful transaction processing, the system generates an order confirmation that is delivered via email, and the order becomes visible in the corresponding seller's dashboard for fulfillment.
+
+### Administrator Flow
+
+`Seller Validation → Transaction Supervision → Incident Management`
+
+The platform administrator operates through a dedicated back-office panel. Their primary responsibility is to review and validate new seller registration requests, ensuring compliance with platform policies before granting access. On an ongoing basis, the administrator monitors transactional activity across the marketplace, identifying anomalies, resolving disputes, and managing any incidents that arise between sellers and customers. The administrator also has the authority to suspend or revoke seller accounts in case of policy violations.
 
 ---
 
