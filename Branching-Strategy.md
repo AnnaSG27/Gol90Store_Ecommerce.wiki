@@ -8,7 +8,7 @@ Contributions must prioritize clear, auditable documentation for the course deli
 - Keep terminology consistent across pages (MVP, seller, customer, administrator, multi-tenant).
 - Use concise academic/technical style.
 - Do not mix placeholder text (for example: "TBD", "to be attached") in final sections.
-- Keep dates in a clear format, for example: `2026-03-21`.
+- Keep dates in a clear format, for example: `dd/mm/year`.
 
 ## Markdown Standards
 
@@ -17,27 +17,6 @@ Contributions must prioritize clear, auditable documentation for the course deli
 - Use tables only when comparison is needed.
 - Keep Mermaid diagrams in fenced blocks with `mermaid`.
 - Keep line length readable and avoid unnecessary HTML unless required for images.
-
-## Evidence and Assets
-
-- Every claim based on external information (pricing, competitor features, etc.) should include a source link.
-- If images are used, provide meaningful `alt` text.
-- Prefer stable assets (tracked files or reliable links) over temporary links.
-- If a page depends on external evidence, add a short note describing what the evidence proves.
-
-## Sprint 1 Alignment Checklist
-
-When contributing content related to Sprint 1 instructions, verify:
-
-1. Deliverables are clearly identified and traceable.
-2. Business case version changes are documented with rationale.
-3. Functional test case design includes: objective, input/preconditions, expected result.
-4. Software quality evidence is included:
-    - Naming standards applied.
-    - Static analysis results or summary.
-    - Any agreed extra quality checks.
-5. Development progress is documented with concrete evidence (screenshots, links, or commits).
-6. Presentation/support material is prepared for both audiences (client and professor) when applicable.
 
 ## Git Strategy: GitHub Flow
 
