@@ -64,7 +64,11 @@ Se realizaron daily stand-ups asincrónicos por canal de equipo durante las 2 se
 - Observación: agregar HTTPS en Sprint 4 antes de cualquier uso con usuarios reales.
 - Observación: la sección "Pago simulado" debe ser más visible en el flujo de checkout.
 
-> 📸 [Captura: demo de la aplicación en producción frente al stakeholder]
+![Demo Sprint Review — panel vendedor demo y admin en producción](evidence/sprint3/vendedor-perfil.png)
+*Demo de la Sprint Review: Vendedor Demo autenticado en el frontend — flujo vendedor presentado al stakeholder.*
+
+![Demo Sprint Review — Django Admin con modelos del sistema](evidence/sprint3/admin-panel.png)
+*Admin panel demostrado durante la Review — CSS cargado, modelos accesibles.*
 
 ---
 

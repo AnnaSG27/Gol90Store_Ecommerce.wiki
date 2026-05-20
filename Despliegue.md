@@ -182,8 +182,12 @@ En el navegador, verificar:
 - `http://<IP_DE_LA_VM>:8000/admin/` → Django Admin con CSS (WhiteNoise activo).
 
 > 📸 [Captura: Home de Gol90 Store en producción — IP de la VM visible en la barra del navegador]
-> 📸 [Captura: /seller/orders con pedido del demo y badge de pendientes]
-> 📸 [Captura: /admin/ con CSS cargado correctamente]
+
+![Panel del vendedor — sesión Vendedor Demo en localhost:3000](evidence/sprint3/vendedor-perfil.png)
+*Sesión del vendedor demo activa en el frontend — verificación del flujo de autenticación y acceso al panel.*
+
+![Django Admin — panel en localhost:8000/admin/](evidence/sprint3/admin-panel.png)
+*Panel Django Admin con CSS cargado (WhiteNoise activo) — modelos Usuarios, Productos, Pedidos visibles.*
 
 ### 3.9 Desactivar seed tras el primer arranque
 
