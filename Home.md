@@ -1,42 +1,72 @@
-# Gol90Store / Marketplace SaaS — Sprint 2 Wiki
+# Gol90 Store — Wiki del Proyecto
 
-Welcome to the official Wiki for the **Gol90Store / Marketplace SaaS** project.
-This Wiki centralizes all evidence and documentation for **Sprint 2** academic evaluation.
+> **URL pública de la aplicación:** `http://<IP_DE_LA_VM>:3000` *(reemplazar tras el despliegue en GCE)*
+> **Repositorio:** https://github.com/AnnaSG27/Gol90Store_Ecommerce
+> **Sprint actual:** 3 — Producto Final
 
-## Project Description
+---
 
-A SaaS marketplace web platform for small businesses and entrepreneurs who currently sell informally through Instagram, WhatsApp, or direct messages. The platform gives sellers a structured digital presence with a product catalog, shopping cart, order management, and operational tools.
+## Equipo
 
-## Main Navigation
-
-| Sprint 2 Deliverable | Wiki Page | Status |
-|---|---|---|
-| Sprint 2 Executive Summary | [01 — Sprint 2 Summary](./01-resumen-sprint-2) | Complete |
-| MVP V2 Objective and Scope | [02 — MVP V2 Objective and Scope](./02-objetivo-alcance-mvp-v2) | Complete |
-| Backlog and User Stories | [03 — Backlog and User Stories](./03-backlog-historias-usuario) | Complete |
-| Business Case V2 | [04 — Business Case V2](./04-caso-negocio-v2) | Complete |
-| Finances | [05 — Finances](./05-finanzas) | Complete |
-| Risk Management | [06 — Risk Management](./06-gestion-riesgos) | Complete |
-| Automated Testing Strategy | [07 — Automated Testing Strategy](./07-estrategia-pruebas-automaticas) | Complete |
-| Test Cases and Execution | [08 — Test Cases and Execution](./08-casos-prueba-ejecucion) | Evidence pending |
-| Traceability Matrix | [09 — Traceability Matrix](./09-matriz-trazabilidad) | Evidence pending |
-| Bug Register and Quality | [10 — Bug Register and Quality](./10-registro-bugs-calidad) | Complete |
-| Usability Testing Protocol | [11 — Usability Testing Protocol](./11-protocolo-pruebas-usabilidad) | Planned (execution Sprint 3) |
-| Architecture and Development | [12 — Architecture and Development](./12-arquitectura-desarrollo) | Complete |
-| Git and CI Evidence | [13 — Git and CI Evidence](./13-evidencia-git-ci) | Evidence pending |
-| Ceremonies | [14 — Ceremonies](./14-ceremonias) | Evidence pending |
-| Presentation Guide | [15 — Presentation Guide](./15-sustentacion) | Complete |
-| Sprint 2 Retrospective | [16 — Sprint 2 Retrospective](./16-retrospectiva-sprint-2) | Complete |
-
-## Historical Context Pages
-
-| Page | Description |
+| Nombre | Rol |
 |---|---|
-| [Branching Strategy](./Branching-Strategy) | Repository branching strategy |
-| [Section 1 — Project Overview](./Section-1.-Project-Overview) | General project overview |
-| [Section 2 — Needs Determination](./Section-2.-Needs-Determination) | Requirements gathering |
-| [Section 3 — Architecture Design](./Section-3.Arquitecture-Design) | Sprint 1 architecture design |
+| Anna Sanchez (AnnaSG27) | Product Owner, backlog, Wiki |
+| Andres Velez Rendon | Tech Lead, despliegue, arquitectura |
+| David Curelop | Frontend, Manual de Usuario |
+| Abraham | QA, pruebas automáticas, pruebas de usabilidad |
 
-## Evaluation Note
+---
 
-This Wiki is the official Sprint 2 delivery artifact. Each section maps directly to a deliverable from the official evaluation guide. Sections marked as "Evidence pending" must be updated with real repository evidence before the final presentation.
+## Sprint 3 — Producto Final
+
+El Sprint 3 cierra el ciclo del proyecto integrador con la aplicación desplegada en nube pública (VM Google Compute Engine), un flujo comprador-vendedor-admin completamente funcional, 56 tests automatizados pasando y pruebas de usabilidad realizadas con 7 usuarios reales. Se entregaron el Manual de Usuario, el Caso de Negocio v3 y la guía de despliegue para VM.
+
+**Cuentas demo:**
+
+| Rol | Email | Password |
+|---|---|---|
+| Comprador | `cliente@gol90store.local` | `Customer12345!` |
+| Vendedor | `vendedor@gol90store.local` | `Seller12345!` |
+| Admin | `admin@gol90store.local` | `Admin12345!` |
+
+---
+
+## Índice Sprint 3
+
+- [Pruebas de Usabilidad — Resultados](Pruebas-de-Usabilidad-Resultados)
+- [Manual de Usuario](Manual-de-Usuario)
+- [Despliegue en VM GCE](Despliegue)
+- [Caso de Negocio v3](Caso-de-Negocio-v3)
+- [Casos de Prueba Sprint 3](Casos-de-Prueba-Sprint-3)
+- [Reporte de Pruebas Automáticas](Reporte-Pruebas-Automaticas)
+- [Sprint Goal y Backlog Sprint 3](Sprint-Goal-y-Backlog-Sprint-3)
+- [Evidencias de Ceremonias Sprint 3](Evidencias-Ceremonias-Sprint-3)
+- [Arquitectura Técnica](Arquitectura-Tecnica)
+- [Equipo y Roles](Equipo-y-Roles)
+
+---
+
+## Índice Sprint 2 (histórico)
+
+| Entregable | Página |
+|---|---|
+| Resumen ejecutivo Sprint 2 | [01 — Resumen Sprint 2](./01-resumen-sprint-2) |
+| Objetivo y alcance MVP V2 | [02 — Objetivo y Alcance](./02-objetivo-alcance-mvp-v2) |
+| Backlog e historias de usuario | [03 — Backlog](./03-backlog-historias-usuario) |
+| Caso de negocio V2 | [04 — Caso de Negocio V2](./04-caso-negocio-v2) |
+| Finanzas | [05 — Finanzas](./05-finanzas) |
+| Gestión de riesgos | [06 — Riesgos](./06-gestion-riesgos) |
+| Estrategia de pruebas automáticas | [07 — Estrategia Pruebas](./07-estrategia-pruebas-automaticas) |
+| Casos de prueba Sprint 2 | [08 — Casos de Prueba](./08-casos-prueba-ejecucion) |
+| Matriz de trazabilidad | [09 — Trazabilidad](./09-matriz-trazabilidad) |
+| Registro de bugs y calidad | [10 — Bugs y Calidad](./10-registro-bugs-calidad) |
+| Protocolo pruebas de usabilidad | [11 — Protocolo Usabilidad](./11-protocolo-pruebas-usabilidad) |
+| Arquitectura y desarrollo | [12 — Arquitectura](./12-arquitectura-desarrollo) |
+| Evidencia Git y CI | [13 — Git CI](./13-evidencia-git-ci) |
+| Ceremonias Sprint 2 | [14 — Ceremonias](./14-ceremonias) |
+| Guía de sustentación | [15 — Sustentación](./15-sustentacion) |
+| Retrospectiva Sprint 2 | [16 — Retrospectiva](./16-retrospectiva-sprint-2) |
+
+---
+
+*Wiki mantenida por el equipo Gol90 Store — Proyecto Integrador 2.*
