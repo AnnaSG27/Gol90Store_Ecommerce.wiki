@@ -45,6 +45,4 @@
 
 ---
 
-## Note
 
-All fields marked as "Pending" must be completed with real results from the repository before the final presentation. Test command outputs, results, and statuses must not be invented.
